@@ -1,0 +1,4 @@
+MantOS Sketch ColorLines - How to Use
+
+1. Click Select An Image (PNG/JPG).
+2. Turtle canvas draws color line strokes.
